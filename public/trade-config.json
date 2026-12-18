@@ -1,6 +1,6 @@
 {
-  "paymentMethod": "Bank transfer",
-  "tradeId": "Order ID 1006184jama",
-  "amount": "5000 USD",
+  "paymentMethod": "m-pesa",
+  "tradeId": "Order ID 3686556",
+  "amount": "500",
   "status": "waiting"
 }
