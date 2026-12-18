@@ -1,6 +1,6 @@
 {
-  "paymentMethod": "m-pesa",
-  "tradeId": "Order ID 3686556",
-  "amount": "500",
+  "paymentMethod": "Vodafone Cash",
+  "tradeId": "Order ID 1435493",
+  "amount": "14.40 USD",
   "status": "waiting"
 }
