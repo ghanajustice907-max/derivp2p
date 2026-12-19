@@ -1,6 +1,6 @@
 {
-  "paymentMethod": "Vodafone Cash",
-  "tradeId": "Order ID 1435493",
-  "amount": "14.40 USD",
+  "paymentMethod": "Bank transfer",
+  "tradeId": "Order ID 1439196",
+  "amount": "9.70 USD",
   "status": "waiting"
 }
