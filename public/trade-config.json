@@ -1,6 +1,6 @@
 {
-  "paymentMethod": "Bank transfer",
-  "tradeId": "Order ID 1439196",
-  "amount": "9.70 USD",
+  "paymentMethod": "MTN Mobile Money (MoMo)",
+  "tradeId": "Order ID 1442447",
+  "amount": "11.71 USD",
   "status": "waiting"
 }
